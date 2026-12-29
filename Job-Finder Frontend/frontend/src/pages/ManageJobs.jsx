@@ -10,7 +10,7 @@ function ManageJobs() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://localhost:8080/jobs")
+    fetch("https://job-finder-project-1.onrender.com/jobs")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Failed to fetch jobs");
@@ -39,7 +39,7 @@ function ManageJobs() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/jobs/${jobId}`,
+        `https://job-finder-project-1.onrender.com/jobs/${jobId}`,
         {
           method: "DELETE"
         }

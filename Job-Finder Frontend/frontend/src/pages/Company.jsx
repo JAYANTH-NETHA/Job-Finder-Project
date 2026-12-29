@@ -34,7 +34,7 @@ function Company() {
       return;
     }
 
-    fetch("http://localhost:8080/companies")
+    fetch("https://job-finder-project-1.onrender.com/companies")
       .then((response) => response.json())
       .then((data) => {
         setCompanies(data);
@@ -59,7 +59,7 @@ function Company() {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/companies",
+        "https://job-finder-project-1.onrender.com/companies",
         {
           method: "POST",
           headers: {
@@ -110,7 +110,7 @@ function Company() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/companies/${companyId}`,
+        `https://job-finder-project-1.onrender.com/companies/${companyId}`,
         {
           method: "DELETE"
         }

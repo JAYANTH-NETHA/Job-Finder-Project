@@ -27,7 +27,7 @@ function PostJob() {
     e.preventDefault();
 
     try {
-      const response = await fetch("http://localhost:8080/jobs", {
+      const response = await fetch("https://job-finder-project-1.onrender.com/jobs", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

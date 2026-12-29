@@ -33,7 +33,7 @@ function EditCompany() {
       return;
     }
 
-    fetch(`http://localhost:8080/companies/${id}`)
+    fetch(`https://job-finder-project-1.onrender.com/companies/${id}`)
       .then((response) => response.json())
       .then((data) => {
         setForm({
@@ -67,7 +67,7 @@ function EditCompany() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/companies/${id}`,
+        `https://job-finder-project-1.onrender.com/companies/${id}`,
         {
           method: "PUT",
           headers: {

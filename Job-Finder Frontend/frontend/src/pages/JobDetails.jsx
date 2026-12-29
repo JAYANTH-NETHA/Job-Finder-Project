@@ -10,7 +10,7 @@ function JobDetails() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`http://localhost:8080/jobs/${id}`)
+    fetch(`https://job-finder-project-1.onrender.com/jobs/${id}`)
       .then((response) => response.json())
       .then((data) => {
         setJob(data);

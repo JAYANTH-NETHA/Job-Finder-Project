@@ -12,7 +12,7 @@ function ViewApplicants() {
 
   useEffect(() => {
     fetch(
-      `http://localhost:8080/applications/job/${id}`
+      `https://job-finder-project-1.onrender.com/applications/job/${id}`
     )
       .then((response) => response.json())
       .then((data) => {

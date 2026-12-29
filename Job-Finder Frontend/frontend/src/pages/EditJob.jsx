@@ -21,7 +21,7 @@ function EditJob() {
   const [updating, setUpdating] = useState(false);
 
   useEffect(() => {
-    fetch(`http://localhost:8080/jobs/${id}`)
+    fetch(`https://job-finder-project-1.onrender.com/jobs/${id}`)
       .then((response) => response.json())
       .then((data) => {
         setForm({
@@ -59,7 +59,7 @@ function EditJob() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/jobs/${id}`,
+        `https://job-finder-project-1.onrender.com/jobs/${id}`,
         {
           method: "PUT",
           headers: {

@@ -18,7 +18,7 @@ function Home() {
 
   useEffect(() => {
 
-    fetch("http://localhost:8080/jobs")
+    fetch("https://job-finder-project-1.onrender.com/jobs")
 
       .then((response) => response.json())
 

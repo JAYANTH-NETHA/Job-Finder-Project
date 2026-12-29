@@ -32,7 +32,7 @@ function Profile() {
       return;
     }
 
-    fetch(`http://localhost:8080/users/${user.user_id}`)
+    fetch(`https://job-finder-project-1.onrender.com/users/${user.user_id}`)
       .then((response) => response.json())
       .then((data) => {
         setForm({
@@ -63,7 +63,7 @@ function Profile() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/users/${user.user_id}`,
+        `https://job-finder-project-1.onrender.com/users/${user.user_id}`,
         {
           method: "PUT",
           headers: {

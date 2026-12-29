@@ -25,7 +25,7 @@ function ApplyJob() {
 
     try {
       const response = await fetch(
-        "http://localhost:8080/applications",
+        "https://job-finder-project-1.onrender.com/applications",
         {
           method: "POST",
           headers: {

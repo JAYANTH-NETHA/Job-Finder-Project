@@ -15,7 +15,7 @@ function MyApplications() {
     }
 
     fetch(
-      `http://localhost:8080/applications/user/${user.user_id}`
+      `https://job-finder-project-1.onrender.com/applications/user/${user.user_id}`
     )
       .then((response) => response.json())
       .then((data) => {

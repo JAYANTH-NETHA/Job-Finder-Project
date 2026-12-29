@@ -16,7 +16,7 @@ function ApplicationStatus({
 
     try {
       const response = await fetch(
-        `http://localhost:8080/applications/${application.application_id}`,
+        `https://job-finder-project-1.onrender.com/applications/${application.application_id}`,
         {
           method: "PUT",
           headers: {
